@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Sammera Perera
+# 👋 Hello, I'm Sameera Perera
 
 <div align="center">
 
